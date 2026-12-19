@@ -13,3 +13,5 @@ Bounty: https://make.fun/bounty/u-gentle-badger-68-last-cookie-excuse-a-one-line
 ```bash
 python3 main.py
 ```
+
+The line lands in `$MAKEFUN_OUTPUT_DIR/entry.txt`, or `/output/entry.txt` when that variable is unset.
